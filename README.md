@@ -28,7 +28,7 @@ VG = VDD × Rsoil / (R1 + Rsoil)
 
 ## Circuit diagram
 
-![Circuit diagram](images/circuit.png)
+![Circuit diagram](circuit.png)
 
 ## Components
 
